@@ -1,0 +1,11 @@
+FROM python:3.12-slim
+
+WORKDIR /app
+
+COPY main.py .
+
+ENV INGEST_ENDPOINT=""
+ENV RUN_DURATION_SECONDS="300"
+ENV HTTP_TIMEOUT_SECONDS="5"
+
+CMD ["python", "main.py"]
